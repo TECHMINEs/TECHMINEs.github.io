@@ -230,7 +230,7 @@
         <a href="#project-chainproof"><span>01 ChainProof</span><strong>Evidence altered</strong></a>
         <a href="#project-relay"><span>02 Relay</span><strong>Model outage</strong></a>
         <a href="#project-devpulse"><span>03 DevPulse</span><strong>Workload strain</strong></a>
-        <a href="#project-nexora"><span>04 Nexora</span><strong>Factory flood</strong></a>
+        <a href="#project-nexora"><span>04 Nexora</span><strong>Building risk</strong></a>
         <a href="#project-autoline"><span>05 AutoLine</span><strong>Plant bottleneck</strong></a>
       </div>
     </nav>
@@ -349,27 +349,27 @@
           <img src="logos/nexora/mark.svg" alt="Nexora logo" class="card-logo" width="72" height="72" loading="lazy">
           <h3 class="card-title">Nexora</h3>
         </div>
-        <p class="card-tagline">Works out what fails first at a factory, before a flood finds out for real.</p>
+        <p class="card-tagline">Works out what fails first in a building, before a flood finds out for real.</p>
         <p class="card-problem"><strong>Problem:</strong> Plants usually discover their single points of failure during the disaster, when it is too late to fix them.</p>
-        <p class="metric"><strong>377</strong><span>golden-value tests across 16 engines. Change one formula and the build fails.</span><a class="proof-link" href="https://github.com/TECHMINEs/Nexora/blob/main/scripts/verify.ts" target="_blank" rel="noopener">See the proof: the test suite</a></p>
+        <p class="metric"><strong>600+</strong><span>golden-value tests on its engines and building rules. Change one formula and the build fails.</span><a class="proof-link" href="https://github.com/TECHMINEs/Nexora/blob/main/scripts/verify.ts" target="_blank" rel="noopener">See the proof: the test suite</a></p>
         <ul class="chips">
           <li>Next.js 14</li><li>TypeScript</li><li>Tailwind CSS</li><li>Radix UI</li><li>Recharts</li>
         </ul>
         <details>
           <summary>How it works</summary>
           <p>
-            Nexora models how floods, cyclones, toxic releases and grid outages would hit a
-            specific facility: which assets fail, what each failure takes down with it, and
-            whether the insurance would cover the loss.
+            Nexora plans a new building against city rules, and estimates what a flood, cyclone,
+            earthquake, fire or long power cut would cost one that already stands, including
+            what the insurance would not pay.
           </p>
           <ul class="points">
             <li>A cascade engine walks each site's dependency graph and flags single points of failure.</li>
             <li>Every number carries its sources, its assumptions and a confidence score, so it can be defended in front of an insurer or a board.</li>
             <li>There's no backend. Sixteen pure calculation engines run in the browser, and the same input always gives the same answer.</li>
-            <li>The facilities in the demo are synthetic, and the app says so on every page.</li>
+            <li>The worked examples are synthetic facilities. A visitor's own building is saved only in their browser.</li>
           </ul>
         </details>
-        <p class="card-demo-note"><strong>Browser model</strong> Synthetic facilities; calculations run locally without a backend.</p>
+        <p class="card-demo-note"><strong>Browser model</strong> Synthetic worked examples; calculations run locally without a backend.</p>
         <div class="card-actions">
           <a href="https://techmines.github.io/Nexora/" class="btn btn--solid card-demo-link" target="_blank" rel="noopener">Live Demo</a>
           <a href="https://github.com/TECHMINEs/Nexora" class="card-link" target="_blank" rel="noopener">Source Code<!-- icon injected by CSS --></a>
@@ -992,7 +992,7 @@
     });
   });
 </script>
-<script src="workbench.js?v=3" defer></script>
+<script src="workbench.js?v=4" defer></script>
 <script src="walkman.js?v=9" defer></script>
 <script src="toy.js?v=3" defer></script>
 <script src="backdrop.js?v=11" defer></script>

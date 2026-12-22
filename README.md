@@ -118,7 +118,7 @@ A telephone handset hangs on a coiled cord from a carriage that rides a rail alo
 | **ChainProof** | Evidence altered: chain of custody for forensic evidence, checked across a database, IPFS and a blockchain | [Demo](https://techmines.github.io/ChainProof/) | [Repo](https://github.com/TECHMINEs/ChainProof) |
 | **Relay** | Model outage: a fault-tolerant gateway that speaks the OpenAI API and fails over between providers | [Demo](https://techmines.github.io/Relay/) | [Repo](https://github.com/TECHMINEs/Relay) |
 | **DevPulse** | Workload strain: developer analytics and burnout signals | [Demo](https://techmines.github.io/DevPulse/) | [Repo](https://github.com/TECHMINEs/DevPulse) |
-| **Nexora** | Factory flood: an operations platform that keeps a plant running through disruption | [Demo](https://techmines.github.io/Nexora/) | [Repo](https://github.com/TECHMINEs/Nexora) |
+| **Nexora** | Building risk: plan a new building against city rules, or see what a flood, storm, earthquake or fire would cost an existing one | [Demo](https://techmines.github.io/Nexora/) | [Repo](https://github.com/TECHMINEs/Nexora) |
 | **AutoLine** | Plant bottleneck: production, parts and quality tracking for an assembly line | [Demo](https://techmines.github.io/AutoLine/) | [Repo](https://github.com/TECHMINEs/AutoLine) |
 
 Each project card links to the exact file that backs its headline number. On GitHub Pages, backend features are simulated where noted.

@@ -11,7 +11,7 @@
     chainproof: ['ChainProof', 'Trace evidence through every hand-off.'],
     relay: ['Relay', 'Watch a request recover when its model provider fails.'],
     devpulse: ['DevPulse', 'Explore illustrative commit patterns and workload signals.'],
-    nexora: ['Nexora', 'Walk through a factory risk scenario.'],
+    nexora: ['Nexora', 'Check a building against floods, storms and fire.'],
     autoline: ['AutoLine', 'Explore production, parts and quality in one place.']
   };
   const loading = document.getElementById('workbench-loading');
