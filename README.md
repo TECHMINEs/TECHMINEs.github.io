@@ -180,7 +180,7 @@ Each project card links to the exact file that backs its headline number. On Git
 - Animation loops sleep when nothing is moving, pause when their section is off screen, and stop in background tabs.
 - three.js loads only when the visitor is within a few screens of the contact section; until then, and if it fails, the flat handset drawing is shown.
 - The 3D telephone renders only while it moves and keeps its shadow map tight around the handset.
-- Static assets carry a version query (`style.css?v=22`, `phone.js?v=13`, ...) so a new deploy is fetched straight away.
+- Static assets carry a version query (such as `style.css?v=33`) so a new deploy is fetched straight away.
 
 ## Run it locally
 
